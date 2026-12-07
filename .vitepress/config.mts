@@ -33,6 +33,22 @@ export default defineConfig({
             { text: '常见问题', link: '/guide/faq' },
           ],
         },
+        {
+          text: '辅助工具',
+          items: [
+            { text: 'LSPosed 模块', link: '/guide/tools/lsposed' },
+          ],
+        },
+        {
+          text: '示例',
+          items: [
+            { text: '聚光灯模式', link: '/guide/examples/spotlight' },
+            { text: '每日赛事', link: '/guide/examples/daily-events' },
+            { text: '特赛（特寻）', link: '/guide/examples/special-race' },
+            { text: '多人模式', link: '/guide/examples/multiplayer' },
+            { text: '稳定刷广告包', link: '/guide/examples/ad-pack' },
+          ],
+        },
       ],
     },
     outline: {
